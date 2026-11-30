@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHub | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">S</span>
+            <h1>StudyHub</h1>
+        </div>
+
+        <div class="profile">
+            <span class="notification">♧</span>
+            <div class="avatar">D</div>
+            <span class="profile-name">Student</span>
+        </div>
+    </header>
+
+    <div class="dashboard">
+
+        <aside class="sidebar">
+            <div class="sidebar-heading">MENU</div>
+
+            <nav class="navigation">
+                <a href="#" class="nav-item active">▦ Dashboard</a>
+                <a href="#" class="nav-item">▤ My Courses</a>
+                <a href="#" class="nav-item">☷ Assignments</a>
+                <a href="#" class="nav-item">▦ Calendar</a>
+                <a href="#" class="nav-item">♧ Study Groups</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-heading">ACCOUNT</div>
+                <a href="#" class="nav-item">⚙ Settings</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <section class="welcome-section">
+                <div>
+                    <h2>Dashboard</h2>
+                    <p>Welcome back! Here's your study overview.</p>
+                </div>
+                <span class="today-label">Your academic workspace</span>
+            </section>
+
+            <section class="overview-grid">
+
+                <div class="card overview-card">
+                    <div class="card-label">Active Courses</div>
+                    <div class="card-number">4</div>
+                    <div class="card-description">Courses you're studying</div>
+                </div>
+
+                <div class="card overview-card">
+                    <div class="card-label">Pending Assignments</div>
+                    <div class="card-number">7</div>
+                    <div class="card-description">Tasks to complete</div>
+                </div>
+
+                <div class="card overview-card">
+                    <div class="card-label">Completed</div>
+                    <div class="card-number">12</div>
+                    <div class="card-description">Assignments finished</div>
+                </div>
+
+                <div class="card overview-card">
+                    <div class="card-label">Upcoming Deadlines</div>
+                    <div class="card-number">2</div>
+                    <div class="card-description">Due soon</div>
+                </div>
+
+            </section>
+
+            <div class="content-grid">
+
+                <section class="card assignments-section">
+                    <div class="section-heading">
+                        <h3>Upcoming Assignments</h3>
+                        <a href="#">View all</a>
+                    </div>
+
+                    <div class="assignment">
+                        <div>
+                            <h4>Graph Algorithms</h4>
+                            <p>Algorithms and Data Structures</p>
+                        </div>
+                        <span class="deadline">Dec 3</span>
+                    </div>
+
+                    <div class="assignment">
+                        <div>
+                            <h4>Database Project</h4>
+                            <p>Database Systems</p>
+                        </div>
+                        <span class="deadline">Dec 5</span>
+                    </div>
+
+                    <div class="assignment">
+                        <div>
+                            <h4>Programming Homework</h4>
+                            <p>Programming Methodology</p>
+                        </div>
+                        <span class="deadline">Dec 8</span>
+                    </div>
+
+                </section>
+
+                <section class="card courses-section">
+                    <div class="section-heading">
+                        <h3>My Courses</h3>
+                        <a href="#">View all</a>
+                    </div>
+
+                    <div class="add-course-form">
+                        <input type="text" id="course-name" placeholder="Course name">
+                        <input type="text" id="course-category" placeholder="Category">
+                        <button id="add-course-btn">Add Course</button>
+                    </div>
+
+                    <div id="courses-container"></div>
+
+                </section>
+
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
